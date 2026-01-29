@@ -1,0 +1,60 @@
+BREAST TISSUE ANALYSIS REPORT
+====================================
+
+Patient ID: BR-2024-001
+Date: January 29, 2026
+Radiologist: Dr. Sarah Johnson, MD
+Facility: City Medical Center
+
+CLINICAL FINDINGS:
+------------------
+
+TUMOR CHARACTERISTICS:
+• Mean Radius: 17.85
+• Mean Texture: 20.38
+• Mean Perimeter: 122.8
+• Mean Area: 1001.0
+• Mean Smoothness: 0.1184
+• Mean Compactness: 0.2776
+• Mean Concavity: 0.3001
+• Mean Concave Points: 0.1471
+• Mean Symmetry: 0.2419
+• Mean Fractal Dimension: 0.07871
+
+ADDITIONAL MEASUREMENTS:
+• Radius SE: 1.095
+• Texture SE: 0.9053
+• Perimeter SE: 8.589
+• Area SE: 153.4
+• Smoothness SE: 0.006399
+• Compactness SE: 0.04904
+• Concavity SE: 0.05373
+• Concave Points SE: 0.01587
+• Symmetry SE: 0.03003
+• Fractal Dimension SE: 0.006193
+
+WORST MEASUREMENTS:
+• Worst Radius: 25.38
+• Worst Texture: 17.33
+• Worst Perimeter: 184.6
+• Worst Area: 2019.0
+• Worst Smoothness: 0.1622
+• Worst Compactness: 0.6656
+• Worst Concavity: 0.7119
+• Worst Concave Points: 0.2654
+• Worst Symmetry: 0.4601
+• Worst Fractal Dimension: 0.1189
+
+IMPRESSION:
+-----------
+Based on the morphological analysis and texture characteristics,
+further evaluation is recommended.
+
+RECOMMENDATION:
+---------------
+Clinical correlation and follow-up imaging as clinically indicated.
+
+Dr. Sarah Johnson, MD
+Diagnostic Radiology
+City Medical Center
+License: MD-2019-5847
